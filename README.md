@@ -1,4 +1,4 @@
-# Minimalist Green Tea 🍵
+# Minimalist Green Tea
 
 A minimal Chrome theme in a fresh, green palette, by Miguel Euraque.
 
