@@ -4,7 +4,7 @@ A minimal Chrome theme in a fresh, green palette, by Miguel Euraque.
 
 A fresh, soft green frame with a pale mint-green toolbar and new tab page, and neutral gray text. It is the gentle green of green tea, clean and easy on the eyes.
 
-![Minimalist Green Tea Theme Preview](images/preview.png)
+![Minimalist Green Tea Theme Preview](images/preview.jpg)
 
 ![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=flat-square)
 
