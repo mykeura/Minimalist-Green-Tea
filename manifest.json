@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "version": "2.6.1",
+  "version": "2.6.2",
   "name": "Minimalist Green Tea",
-  "description": "Minimalist Green Tea by mykeura",
+  "description": "A minimal Chrome theme: soft green frame, pale mint surfaces, neutral gray text.",
   "author": "Miguel Euraque",
   "theme": {
     "colors": {
